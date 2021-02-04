@@ -4,22 +4,25 @@ Here is a list of web3 wallet, with their compatibility with Mooni
 
 - Metamask
   - [X] Chrome extension
+- Metamask Mobile
+  - [X] In-app browser
+  - [X] Via WC desktop
+  - [X] Via WC mobile iOS
+  - [ ] Via WC mobile Android
 - Trust wallet
   - [X] Via WC desktop
-  - [ ] Via WC mobile iOS
+  - [ ] Via WC mobile iOS `Error, redirecting to Trust website`
   - [ ] Via WC mobile Android
 - Rainbow wallet
   - [X] Via WC desktop
-  - [ ] Via WC mobile iOS
+  - [X] Via WC mobile iOS
   - [ ] Via WC mobile Android
 - Pillar wallet
-  - [ ] Via WC desktop
-  - [ ] Via WC mobile iOS
+  - [ ] Via WC desktop `Error with signature, invalid signer address`
+  - [ ] Via WC mobile iOS 
   - [ ] Via WC mobile Android
 - Crypto.com DeFi Wallet
-  - [ ] Via WC desktop
-  - [ ] Via WC mobile iOS
-  - [ ] Via WC mobile Android
+  - [ ] Via WC desktop `Stuck on eth_sign popup`
 - Alpha Wallet
   - [ ] Via WC desktop: `Error with signature`
 
