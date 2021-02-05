@@ -25,20 +25,21 @@ Here is a list of web3 wallet, with their compatibility with Mooni
 - Status.im
   - [X] In-App browser
 
-- [ ] Portis
-- [ ] Ledger
-- [ ] Fortmatic
+## TODO
+
+- Ledger
 
 ## Not expected to work
 
-## Wallets with no support of Wallet Connect
+### Wallets with no support of Wallet Connect
 
 - Coinbase Wallet
 
-## Wallets that doesn't follow web3 standards
+### Wallets that doesn't follow web3 standards
 
+- Fortmatic: not responding to state-of-the-art RPC requests
 
-## Smart wallets
+### Smart wallets
 Some technical limitations from 3rd party provider makes only able to support Externally Owned Accounts and not smart contract accounts.
 
 List of smart contract wallets:
@@ -49,6 +50,10 @@ List of smart contract wallets:
 
 When we will support smart accounts, we will have to implement signatures with [EIP 1271](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1271.md)
 
-### Notes
+### Other
+
+- Portis: Problems with cookies
+
+## Notes
 
 By using native iOS browsers and connecting via WalletConnect, there is often problems with link redirecting to wallet web pages or to the store.
