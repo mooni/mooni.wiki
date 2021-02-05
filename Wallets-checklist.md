@@ -32,6 +32,10 @@ Here is a list of web3 wallet, with their compatibility with Mooni
   - [ ] Via WC mobile iOS `Error, redirecting to Trust website`
   - [ ] Via WC mobile Android
 
+- [ ] Portis
+- [ ] Ledger
+- [ ] Fortmatic
+
 ## Not expected to work
 
 ## Wallets with no support of Wallet Connect
