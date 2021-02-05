@@ -8,7 +8,7 @@ Here is a list of web3 wallet, with their compatibility with Mooni
   - [X] In-app browser
   - [X] Via WC desktop
   - [X] Via WC mobile iOS
-  - [ ] Via WC mobile Android
+  - [ ] Via WC mobile Android *Wrong network ID returned [see issue](https://github.com/MetaMask/metamask-mobile/issues/2202)*
 - Trust wallet
   - [X] Via WC desktop
   - [ ] Via WC mobile iOS *almost works, but redirects to Trust wallet web page after login successful* 
