@@ -24,6 +24,7 @@ Here is a list of web3 wallet, with their compatibility with Mooni
 - Crypto.com DeFi Wallet
   - [ ] Via WC desktop `Stuck on eth_sign popup`
 - Alpha Wallet
+  - [ ] In-App browser
   - [ ] Via WC desktop: `Error with signature`
 - Status.im
   - [ ] In-App browser
