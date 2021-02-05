@@ -25,6 +25,11 @@ Here is a list of web3 wallet, with their compatibility with Mooni
   - [ ] Via WC desktop `Stuck on eth_sign popup`
 - Alpha Wallet
   - [ ] Via WC desktop: `Error with signature`
+- Status.im
+  - [ ] In-App browser
+  - [ ] Via WC desktop
+  - [ ] Via WC mobile iOS `Error, redirecting to Trust website`
+  - [ ] Via WC mobile Android
 
 ## Not expected to work
 
