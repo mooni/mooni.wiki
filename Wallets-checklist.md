@@ -28,16 +28,13 @@ Here is a list of web3 wallet, with their compatibility with Mooni
 ## TODO
 
 - Ledger
+Ledger wallet can be used through Metamask, but we plan to directly support Ledger without Metamask.
 
 ## Not expected to work
 
 ### Wallets with no support of Wallet Connect
 
 - Coinbase Wallet
-
-### Wallets that doesn't follow web3 standards
-
-- Fortmatic: not responding to state-of-the-art RPC requests
 
 ### Smart wallets
 Some technical limitations from 3rd party provider makes only able to support Externally Owned Accounts and not smart contract accounts.
@@ -52,7 +49,7 @@ When we will support smart accounts, we will have to implement signatures with [
 
 ### Other
 
-- Portis: Problems with cookies
+- Portis and Fortmatic: Centralized wallet, have not been updated for a while, not open source anymore, not following state-of-the art web3 specifications.
 
 ## Notes
 
