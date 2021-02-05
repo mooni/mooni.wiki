@@ -17,10 +17,6 @@ Here is a list of web3 wallet, with their compatibility with Mooni
   - [X] Via WC desktop
   - [X] Via WC mobile iOS
   - [ ] Via WC mobile Android
-- Pillar wallet
-  - [ ] Via WC desktop `Error with signature, invalid signer address`
-  - [ ] Via WC mobile iOS 
-  - [ ] Via WC mobile Android
 - Crypto.com DeFi Wallet
   - [ ] Via WC desktop `Stuck on eth_sign popup`
 - Alpha Wallet
@@ -52,6 +48,9 @@ List of smart contract wallets:
 - Gnosis Safe
 - Argent
 - Monolith
+- Pillar wallet
+
+When we will support smart accounts, we will have to implement signatures with [EIP 1271](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1271.md)
 
 ### Notes
 Signature requests via Wallet Connect shows on mobile as hex, so users cannot read and verify what's inside the message. 
